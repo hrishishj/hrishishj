@@ -24,8 +24,8 @@ Google Professional ML Engineer · Microsoft AI-900 · GitHub Certified: Agentic
 
 I write deep dives on how these systems work on LinkedIn: [linkedin.com/in/hrishish-jain-463a83223](https://www.linkedin.com/in/hrishish-jain-463a83223)
 
-- [Why I do not allow the LLM to edit a document](PASTE-ARTICLE-LINK)
-- [Model suggests, Policy Decides – My approach to incident agent](PASTE-ARTICLE-LINK)
+- [Why I do not allow the LLM to edit a document](https://lnkd.in/p/dRzafe8g)
+- [Model suggests, Policy Decides – My approach to incident agent](https://lnkd.in/p/dRJtQaac)
 
 <!--
 **hrishishj/hrishishj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
